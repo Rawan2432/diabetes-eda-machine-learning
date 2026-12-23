@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+*.py[cod]
+# Do not publish the dataset until its original license is confirmed.
+data/*.csv
